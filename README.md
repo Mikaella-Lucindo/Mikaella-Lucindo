@@ -4,6 +4,31 @@ Estudante de **Ciência da Computação na FIAP** com foco em **Análise de Dado
 
 Gosto de verificar a consistência das informações e de transformar dados em relatórios e indicadores claros.
 
+## Projeto em destaque
+
+### [Análise de Vendas de E-commerce](https://github.com/Mikaella-Lucindo/ecommerce-sales-analysis)
+
+Análise completa de um e-commerce fictício, da limpeza dos dados ao dashboard.
+
+- Analisei **10.192 registros** e **5.111 pedidos**.
+- Removi duplicatas com Pandas, que inflavam as vendas em cerca de US$ 380, e consultei receita, lucro e margem no PostgreSQL.
+- Construí um dashboard no Power BI e identifiquei que descontos altos estavam associados a prejuízo na maioria dos pedidos.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+## Atividades da faculdade (FIAP)
+
+As atividades e os trabalhos acadêmicos da FIAP ficam em outra conta do GitHub:
+
+**[github.com/Miiixy](https://github.com/Miiixy)**
+
+Alguns exemplos:
+
+- **[GS02 - Citizen Assist AI](https://github.com/Miiixy/GS02-Citizen-assist-AI):** assistente que analisa o consumo residencial de energia, simula a economia com lâmpadas LED e dimensiona energia solar, em Python e Jupyter Notebook.
+- **[GS01 - Soluções em Energias Renováveis e Sustentáveis](https://github.com/Miiixy/GS01-Solucoes-em-Energias-Renovaveis-e-Sustentaveis):** solução em Python para o tema de energias renováveis e sustentabilidade.
+
 ## Áreas de interesse
 
 - **Análise de dados:** análise exploratória, tratamento, visualização, dashboards e KPIs
@@ -31,17 +56,11 @@ Gosto de verificar a consistência das informações e de transformar dados em r
 ![Word](https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white)
 ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
 
-## Projetos
-
-Meus projetos acadêmicos da FIAP estão em outra conta: [github.com/Miiixy](https://github.com/Miiixy). Dois deles:
-
-- **[GS02 - Citizen Assist AI](https://github.com/Miiixy/GS02-Citizen-assist-AI):** assistente que analisa o consumo residencial de energia, simula a economia com lâmpadas LED e dimensiona energia solar, em Python e Jupyter Notebook.
-- **[GS01 - Soluções em Energias Renováveis e Sustentáveis](https://github.com/Miiixy/GS01-Solucoes-em-Energias-Renovaveis-e-Sustentaveis):** solução em Python para o tema de energias renováveis e sustentabilidade.
-
 ## Formação e cursos
 
 - Bacharelado em Ciência da Computação, FIAP (2026 a 2029), bolsista integral pelo ProUni
 - Google Data Analytics, Coursera (em andamento)
+- Google AI, Coursera (em andamento)
 - PostgreSQL, Alura (concluído)
 - Engenharia de Software, FIAP (concluído)
 
